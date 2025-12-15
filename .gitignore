@@ -1,0 +1,21 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# ROS runtime
+.ros/
+*.bag
+*.db3
+
+# Gazebo
+~/.gazebo/
+*.world
+
+# Python
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
